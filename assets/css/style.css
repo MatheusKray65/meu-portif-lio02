@@ -1,0 +1,106 @@
+#imagem-perfil {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid black;
+}
+.paragrafo {
+    font-size: 22px;
+    color:black;
+    font-weight: 600;
+}
+.item {
+    font-size: 21px;
+    color:black;
+    font-weight: 600;
+}
+.Habilidades {
+    font-size: 22px;
+    color:black;
+    font-weight: 700;
+    
+}
+.instagram {
+    color: black;
+}
+
+nav{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li{
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+header {
+    background-color: beige;
+    text-align: center;
+}
+nav ul li a:hover {
+   color: cornflowerblue;
+}
+img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+
+}
+.cards {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba( 0, 0, 0, 0.2);
+    margin: 1rem;
+    padding: 1rem;
+    width: 15rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+.cards i {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+.fa-html5 {
+    color: #E34F26;
+    font-size: 4rem;
+}
+.fa-css3-alt {
+    color: #1572B6;
+    font-size: 4rem;
+}
+.fa-js {
+    color: #F7DF1E;
+    font-size: 4rem;
+}
+.fa-react {
+    color: #61DAFB;
+    font-size: 4rem;
+}
+.fa-node-js {
+    color: #339933;
+    font-size: 4rem;
+}
+.fa-database {
+    color: #336791;
+    font-size: 4rem;
+}
